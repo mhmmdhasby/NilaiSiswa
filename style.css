@@ -1,198 +1,117 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
-
-*{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Poppins', sans-serif;
-}
-
 body{
-  min-height: 100vh;
-  background: linear-gradient(
-    135deg,
-    #5d2de6,
-    #8f5bff
-  );
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
+    margin:0;
+    padding:15px;
+    background:darkred;
+    font-family:Arial,sans-serif;
 }
 
 .container{
-  width: 100%;
-  max-width: 420px;
+    max-width:800px;
+    margin:auto;
 }
 
-.title{
-  text-align: center;
-  color: white;
-  font-size: 28px;
-  font-weight: 700;
-  margin-bottom: 20px;
+h2{
+    text-align:center;
+    color:white;
+    font-size:20px;
 }
 
-/* CARD FORM */
 .form-box{
-  background: rgba(255,255,255,0.2);
-  backdrop-filter: blur(10px);
-  padding: 20px;
-  border-radius: 25px;
-  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
-}
-
-.form-box h2{
-  text-align: center;
-  color: white;
-  margin-bottom: 20px;
-}
-
-.input-group{
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
+    background:#f2f2f2;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:15px;
 }
 
 input{
-  width: 100%;
-  padding: 18px;
-  border: none;
-  outline: none;
-  border-radius: 20px;
-  background: rgba(255,255,255,0.8);
-  font-size: 16px;
-  color: #333;
-  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+    width:100%;
+    box-sizing:border-box;
+    padding:15px;
+    margin-bottom:15px;
+    border:2px solid #ccc;
+    border-radius:15px;
+    font-size:15px;
 }
 
-input::placeholder{
-  color: #777;
-}
-
-/* BUTTON */
 .button-group{
-  display: flex;
-  gap: 12px;
-  margin-top: 20px;
+    display:flex;
+    gap:10px;
+}
+
+.button-group button{
+    flex:1;
 }
 
 button{
-  flex: 1;
-  padding: 16px;
-  border: none;
-  border-radius: 20px;
-  cursor: pointer;
-  font-size: 17px;
-  font-weight: 600;
-  transition: 0.3s;
+    padding:15px;
+    border:none;
+    border-radius:15px;
+    color:white;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
 }
 
-button:hover{
-  transform: scale(1.03);
-}
-
-.tambah{
-  background: linear-gradient(
-    to right,
-    #2f00ff,
-    #4b2dff
-  );
-  color: white;
-}
-
-.update{
-  background: #d9d9d9;
-  color: #666;
-}
-
+#tombolTambah,
+#tombolUpdate,
 .reset{
-  background: linear-gradient(
-    to right,
-    #2f00ff,
-    #4b2dff
-  );
-  color: white;
+    background:black;
 }
 
-/* CARD HASIL */
+button:disabled{
+    background:#d9d9d9 !important;
+    color:#888;
+    cursor:not-allowed;
+}
+
 .card{
-  background: white;
-  border-radius: 30px;
-  padding: 25px;
-  margin-top: 20px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    margin-bottom:20px;
 }
 
 .card h3{
-  font-size: 32px;
-  margin-bottom: 15px;
-  color: #111;
+    margin-top:0;
+    font-size:25px;
 }
 
 .card p{
-  margin: 10px 0;
-  font-size: 18px;
-  color: #333;
+    font-size:15px;
 }
 
-.status{
-  color: #00aa55;
-  font-weight: 600;
-}
-
-/* BUTTON CARD */
 .aksi{
-  display: flex;
-  gap: 15px;
-  margin-top: 20px;
+    display:flex;
+    gap:10px;
+    margin-top:15px;
 }
 
 .edit{
-  flex: 1;
-  background: #f3bf12;
-  color: white;
+    flex:1;
+    background:orange;
 }
 
 .hapus{
-  flex: 1;
-  background: #ff0000;
-  color: white;
+    flex:1;
+    background:red;
 }
 
-/* RATA-RATA */
-.rata-rata{
-  margin-top: 20px;
-  background: #060629;
-  color: white;
-  padding: 25px;
-  border-radius: 25px;
-  text-align: center;
-  font-size: 28px;
-  font-weight: 700;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+.total-box{
+    background:#07122d;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:20px;
+    font-size:20px;
+    font-weight:bold;
 }
 
-/* RESPONSIVE */
-@media(max-width:480px){
+.lulus{
+    color:green;
+    font-weight:bold;
+}
 
-  .title{
-    font-size: 24px;
-  }
-
-  .button-group{
-    flex-direction: column;
-  }
-
-  .aksi{
-    flex-direction: column;
-  }
-
-  .card h3{
-    font-size: 28px;
-  }
-
-  .rata-rata{
-    font-size: 22px;
-  }
+.tidak-lulus{
+    color:red;
+    font-weight:bold;
 }

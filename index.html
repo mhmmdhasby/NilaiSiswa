@@ -1,16 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-  <title>Firebase SPCK</title>
-
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penilaian Siswa</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Test Firebase</h1>
-<button onclick="simpanData()">Simpan</button>
+<div class="container">
 
-<script type="module" src="script.js"></script>
+    <h2>Penilaian Siswa</h2>
+
+    <div class="form-box">
+
+        <input type="text" id="nama" placeholder="Nama Siswa">
+
+        <input type="number" id="tugas" placeholder="Nilai Tugas">
+
+        <input type="number" id="uts" placeholder="Nilai UTS">
+
+        <input type="number" id="uas" placeholder="Nilai UAS">
+
+        <div class="button-group">
+
+            <button id="tombolTambah" onclick="simpan()">
+                Tambah
+            </button>
+
+            <button id="tombolUpdate" onclick="ubah()" disabled>
+                Update
+            </button>
+
+            <button class="reset" onclick="bersihkan()">
+                Reset
+            </button>
+
+        </div>
+
+    </div>
+
+    <div id="hasil"></div>
+
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
